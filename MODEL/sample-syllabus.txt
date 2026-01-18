@@ -1,0 +1,42 @@
+# Sample Syllabus for Testing
+
+## BE02R0021 - English for Technical Communication
+
+**Semester:** 2  
+**Credits:** 3  
+**Total Hours:** 90 (30L + 30P + 30PBL)
+
+### Course Outcomes (COs):
+1. **CO1:** Understand the fundamentals of technical communication and its importance in engineering practice.
+2. **CO2:** Apply effective written communication skills for technical documentation.
+3. **CO3:** Demonstrate oral presentation skills for technical topics.
+4. **CO4:** Analyze and interpret technical literature and reports.
+5. **CO5:** Create comprehensive technical reports and documentation.
+
+### Program Outcomes (POs):
+- PO1: Engineering knowledge
+- PO2: Problem analysis
+- PO3: Design/development of solutions
+- PO4: Conduct investigations of complex problems
+- PO5: Modern tool usage
+- PO6: The engineer and society
+- PO7: Environment and sustainability
+- PO8: Ethics
+- PO9: Individual and team work
+- PO10: Communication
+- PO11: Project management and finance
+- PO12: Life-long learning
+
+### Units:
+1. **Unit 1:** Introduction to Technical Communication (5 hours)
+2. **Unit 2:** Written Communication (6 hours)
+3. **Unit 3:** Oral Communication (6 hours)
+4. **Unit 4:** Technical Documentation (5 hours)
+5. **Unit 5:** Professional Ethics in Communication (4 hours)
+6. **Unit 6:** Advanced Technical Writing (4 hours)
+
+### Assessment:
+- Theory: 70 marks
+- Practical: 50 marks
+- PBL: 30 marks
+- Total: 200 marks

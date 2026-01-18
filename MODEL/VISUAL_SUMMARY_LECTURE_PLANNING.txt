@@ -1,0 +1,350 @@
+================================================================================
+GRAPHICAL VISUAL SUMMARY - LECTURE PLANNING
+Subject: English for Technical Communication (BE02R0021)
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    TOTAL COURSE HOURS BREAKDOWN                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Total: 90 HOURS
+
+    LECTURES (30 hrs)      PRACTICALS (30 hrs)      PBL (30 hrs)
+    ▓▓▓▓▓▓▓▓▓▓             ▓▓▓▓▓▓▓▓▓▓             ▓▓▓▓▓▓▓▓▓▓
+    ▓▓▓▓▓▓▓▓▓▓             ▓▓▓▓▓▓▓▓▓▓             ▓▓▓▓▓▓▓▓▓▓
+    (33%)                  (33%)                  (33%)
+
+================================================================================
+COURSE OUTCOMES (COs) - HOUR DISTRIBUTION
+================================================================================
+
+CO1: Understanding Communication (5 hours)
+    ▓▓▓▓▓ 17% of lectures
+
+CO2: Vocabulary & Grammar (6 hours)
+    ▓▓▓▓▓▓ 20% of lectures
+
+CO3: Professional Document Writing (6 hours)
+    ▓▓▓▓▓▓ 20% of lectures
+
+CO4: Group Communication, Presentations, Phonetics, Reading (8 hours)
+    ▓▓▓▓▓▓▓▓ 27% of lectures
+
+CO5: Literature Analysis & Language (5 hours)
+    ▓▓▓▓▓ 17% of lectures
+
+                        TOTAL: 30 LECTURES
+
+================================================================================
+UNIT-WISE BREAKDOWN (Original Syllabus Structure)
+================================================================================
+
+UNIT 1: Introduction to Technical Communication → 5 hours → CO1
+        ┌─────────────────────────────────────┐
+        │ Lectures 1-5                        │
+        │ • Communication Process             │
+        │ • Types of Communication            │
+        │ • Technical Communication Basics    │
+        │ • Characteristics & Differences     │
+        └─────────────────────────────────────┘
+
+UNIT 2: Vocabulary Building & Grammar → 6 hours → CO2
+        ┌─────────────────────────────────────┐
+        │ Lectures 6-11                       │
+        │ • One-word Substitutes              │
+        │ • Word Formation                    │
+        │ • Prefixes & Suffixes               │
+        │ • Grammar Fundamentals              │
+        │ • Active/Passive Voice              │
+        │ • Coherence & Clarity               │
+        └─────────────────────────────────────┘
+
+UNIT 3: Professional Document Writing → 6 hours → CO3
+        ┌─────────────────────────────────────┐
+        │ Lectures 12-17                      │
+        │ • Paragraph Writing                 │
+        │ • Object/Scene Description          │
+        │ • Précis Writing                    │
+        │ • Story Completion                  │
+        │ • Letter Writing                    │
+        │ • Document Preparation              │
+        └─────────────────────────────────────┘
+
+UNIT 4: Speaking Skills → 5 hours → Part of CO4
+        ┌─────────────────────────────────────┐
+        │ Lectures 18-22                      │
+        │ • Phonetics & IPA                   │
+        │ • Presentation Skills (Intro)       │
+        │ • Presentation Delivery             │
+        │ • Group Communication               │
+        │ (Conversations, Debates, GDs)       │
+        └─────────────────────────────────────┘
+
+UNIT 5: Listening & Reading Skills → 4 hours → Part of CO4
+        ┌─────────────────────────────────────┐
+        │ Lectures 23-26                      │
+        │ • Listening (Meaning & Purpose)     │
+        │ • Listening Barriers & Note-taking  │
+        │ • Reading Techniques                │
+        │ • Advanced Reading Strategies       │
+        └─────────────────────────────────────┘
+
+UNIT 6: Enhancing Language through Literature → 4 hours → CO5
+        ┌─────────────────────────────────────┐
+        │ Lectures 27-30                      │
+        │ • Story Analysis                    │
+        │ • Theme & Literary Devices          │
+        │ • Literary Techniques               │
+        │ • Interpretation & Synthesis        │
+        └─────────────────────────────────────┘
+
+================================================================================
+LECTURE MAPPING TABLE
+================================================================================
+
+LECTURE NO. | UNIT | TOPIC                              | CO  | HOURS
+────────────────────────────────────────────────────────────────────────
+1-1         │ 1    │ Communication Process              │ CO1 │ 1
+1-2         │ 1    │ Types of Communication             │ CO1 │ 1
+1-3         │ 1    │ Technical Communication Definition  │ CO1 │ 1
+1-4         │ 1    │ Characteristics of Tech Comm       │ CO1 │ 1
+1-5         │ 1    │ Difference: Tech vs General        │ CO1 │ 1
+────────────────────────────────────────────────────────────────────────
+2-1         │ 2    │ One-word Substitutes               │ CO2 │ 1
+2-2         │ 2    │ Word Formation Processes           │ CO2 │ 1
+2-3         │ 2    │ Prefixes, Suffixes, Abbreviations │ CO2 │ 1
+2-4         │ 2    │ Grammar: Parts & Tenses            │ CO2 │ 1
+2-5         │ 2    │ Active & Passive Voice             │ CO2 │ 1
+2-6         │ 2    │ Grammar Application & Coherence    │ CO2 │ 1
+────────────────────────────────────────────────────────────────────────
+3-1         │ 3    │ Paragraph Writing Fundamentals     │ CO3 │ 1
+3-2         │ 3    │ Object/Picture Description         │ CO3 │ 1
+3-3         │ 3    │ Précis & Proofreading              │ CO3 │ 1
+3-4         │ 3    │ Story Completion                   │ CO3 │ 1
+3-5         │ 3    │ Letter Writing - Formats           │ CO3 │ 1
+3-6         │ 3    │ Document Preparation               │ CO3 │ 1
+────────────────────────────────────────────────────────────────────────
+4-1         │ 4    │ Phonetics & IPA                    │ CO4 │ 1
+4-2         │ 4    │ Presentation Skills - Intro        │ CO4 │ 1
+4-3         │ 4    │ Presentation Organization & Delivery│CO4│ 1
+4-4         │ 4    │ Group Communication (GDs, Debates) │ CO4 │ 1
+4-5         │ 5    │ Listening: Meaning & Purpose       │ CO4 │ 1
+4-6         │ 5    │ Listening Barriers & Note-taking   │ CO4 │ 1
+4-7         │ 5    │ Reading: Purpose & Techniques      │ CO4 │ 1
+4-8         │ 5    │ Advanced Reading Strategies        │ CO4 │ 1
+────────────────────────────────────────────────────────────────────────
+5-1         │ 6    │ "Red Rice Granary" Analysis        │ CO5 │ 1
+5-2         │ 6    │ "Gift of Magi" - Theme Analysis    │ CO5 │ 1
+5-3         │ 6    │ "World-Renowned Nose" - Techniques │ CO5 │ 1
+5-4         │ 6    │ "Lady or Tiger" - Interpretation   │ CO5 │ 1
+5-5         │ 6    │ Literature Synthesis               │ CO5 │ 1
+────────────────────────────────────────────────────────────────────────
+                                    TOTAL: 30 LECTURES
+
+================================================================================
+PRACTICAL ACTIVITIES (30 HOURS) - 10 ACTIVITIES
+================================================================================
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ PRACTICAL NO. │ ACTIVITY NAME                   │ HOURS │ ASSESSMENT    │
+├──────────────────────────────────────────────────────────────────────────┤
+│ P1            │ Short Speeches                  │ 2     │ 5 marks       │
+│ P2            │ Paragraph Writing & Story       │ 2     │ 10 marks      │
+│ P3            │ Listening (Podcasts, TED)       │ 2     │ 10 marks      │
+│ P4            │ Vocabulary & Grammar Practice   │ 4     │ 20 marks      │
+│ P5            │ Reading & Précis Writing        │ 2     │ 10 marks      │
+│ P6            │ Role Play                       │ 4     │ 10 marks      │
+│ P7            │ Letter Writing                  │ 2     │ 10 marks      │
+│ P8            │ Object/Picture Description      │ 2     │ 10 marks      │
+│ P9            │ Debate                          │ 4     │ 10 marks      │
+│ P10           │ Group Discussions (GDs)         │ 4     │ 10 marks      │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                        TOTAL: 30 hours │ 100 marks     │
+└──────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+PROBLEM-BASED LEARNING (PBL) - 30 HOURS - 10 TOPICS
+================================================================================
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ PBL NO. │ TOPIC                              │ HOURS │ ASSESSMENT      │
+├──────────────────────────────────────────────────────────────────────────┤
+│ PBL-1   │ Technical Video Based Learning     │ 3     │ 3 marks        │
+│ PBL-2   │ Preparing Professional Documents   │ 3     │ 3 marks        │
+│ PBL-3   │ Reading Activity                   │ 3     │ 3 marks        │
+│ PBL-4   │ Group Discussion                   │ 3     │ 3 marks        │
+│ PBL-5   │ Presentation Activity              │ 3     │ 3 marks        │
+│ PBL-6   │ Case Study - Miscommunication      │ 3     │ 3 marks        │
+│ PBL-7   │ Podcast Listening                  │ 3     │ 3 marks        │
+│ PBL-8   │ Vocabulary Building                │ 3     │ 3 marks        │
+│ PBL-9   │ Phonetics Activity                 │ 3     │ 3 marks        │
+│ PBL-10  │ Audiobook Listening                │ 3     │ 3 marks        │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                        TOTAL: 30 hours │ 30 marks      │
+└──────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+ASSESSMENT BREAKDOWN (200 MARKS TOTAL)
+================================================================================
+
+Theory Component:
+    ┌────────────────────────────────────────┐
+    │ End Semester Exam (ESE): 50 marks      │
+    │ Internal Assessment: 20 marks          │
+    └────────────────────────────────────────┘
+    TOTAL THEORY: 70 marks (35%)
+
+Practical Component:
+    ┌────────────────────────────────────────┐
+    │ Practical Assessment: 20 marks         │
+    │ Practical ESE: 30 marks                │
+    └────────────────────────────────────────┘
+    TOTAL PRACTICAL: 50 marks (25%)
+
+Problem-Based Learning:
+    ┌────────────────────────────────────────┐
+    │ PBL Activities: 30 marks               │
+    └────────────────────────────────────────┘
+    TOTAL PBL: 30 marks (15%)
+
+Internal Continuous Evaluation:
+    ┌────────────────────────────────────────┐
+    │ Participation, Assignments: 50 marks   │
+    └────────────────────────────────────────┘
+    TOTAL ICE: 50 marks (25%)
+
+    ════════════════════════════════════════
+    GRAND TOTAL: 200 MARKS (100%)
+    ════════════════════════════════════════
+
+================================================================================
+CO-PO MAPPING MATRIX
+================================================================================
+
+        │ PO1 │ PO2 │ PO3 │ PO4 │ PO5 │ PO6 │ PO7 │ PO8 │ PO9 │ PO10│ PO11│
+────────┼─────┼─────┼─────┼─────┼─────┼─────┼─────┼─────┼─────┼─────┼─────┤
+CO1     │  ✓  │  ✓  │     │     │     │  ✓  │     │  ✓  │  ✓  │     │     │
+CO2     │  ✓  │     │     │     │     │     │     │     │  ✓  │     │     │
+CO3     │  ✓  │     │     │     │     │     │     │     │  ✓  │  ✓  │     │
+CO4     │  ✓  │  ✓  │     │     │     │     │     │  ✓  │  ✓  │  ✓  │  ✓  │
+CO5     │  ✓  │     │     │     │     │  ✓  │     │     │     │     │  ✓  │
+────────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┘
+
+Legend: ✓ = Mapped
+
+Key Program Outcomes Most Covered:
+  • PO1: Engineering Knowledge → 5 COs
+  • PO8: Team Work → 3 COs
+  • PO9: Communication → 5 COs
+  • PO10: Project Management → 3 COs
+
+================================================================================
+LEARNING FLOW DIAGRAM
+================================================================================
+
+START → UNIT 1 (5 hrs) → UNIT 2 (6 hrs) → UNIT 3 (6 hrs)
+         ↓               ↓               ↓
+        CO1            CO2             CO3
+    Understanding  Vocabulary &    Professional
+    Communication  Grammar         Documents
+         
+         ↓               ↓               ↓
+       ↓               ↓               ↓
+UNIT 4 (5 hrs) → UNIT 5 (4 hrs) → UNIT 6 (4 hrs) → END
+    ↓               ↓               ↓
+  CO4            CO4             CO5
+Speaking       Listening &    Literature
+Phonetics      Reading        Analysis
+Presentations
+
+================================================================================
+RBT LEVEL DISTRIBUTION (Revised Bloom's Taxonomy)
+================================================================================
+
+Understanding (U):
+    CO1 ▓▓▓▓▓▓ (5 hours) - Learning foundational concepts
+    └─ Comprehend communication processes
+
+Apply/Create (C):
+    CO2 ▓▓▓▓▓▓▓▓ (6 hours) - Use vocabulary and grammar
+    CO3 ▓▓▓▓▓▓▓▓ (6 hours) - Write professional documents
+    CO5 ▓▓▓▓▓▓ (5 hours) - Apply literary learning
+    
+Analyze/Evaluate (N):
+    CO4 ▓▓▓▓▓▓▓▓▓▓ (8 hours) - Complex communication tasks
+
+================================================================================
+STUDENT LEARNING PROGRESSION
+================================================================================
+
+WEEK 1-2: Foundation Understanding (Unit 1)
+    Know communication basics
+    ↓
+WEEK 3-4: Vocabulary & Grammar Mastery (Unit 2)
+    Improve writing clarity
+    ↓
+WEEK 5-6: Professional Writing (Unit 3)
+    Apply skills to real documents
+    ↓
+WEEK 7-8: Speaking & Phonetics (Unit 4)
+    Improve verbal communication
+    ↓
+WEEK 9-10: Listening & Reading (Unit 5)
+    Enhance comprehension
+    ↓
+WEEK 11-12: Literature & Synthesis (Unit 6)
+    Understand cultural context
+    ↓
+FINAL ASSESSMENT: All COs integrated
+    Demonstrate mastery across all skills
+
+================================================================================
+QUICK REFERENCE - WHAT STUDENTS LEARN
+================================================================================
+
+In CO1 (5 hours):
+  → What is technical communication?
+  → Why engineers need it
+  → Types of communication
+
+In CO2 (6 hours):
+  → Build vocabulary
+  → Master grammar rules
+  → Write with clarity
+
+In CO3 (6 hours):
+  → Write professional letters
+  → Describe objects precisely
+  → Create proper documents
+
+In CO4 (8 hours):
+  → Give effective presentations
+  → Participate in group discussions
+  → Listen and read effectively
+  → Understand pronunciation
+
+In CO5 (5 hours):
+  → Analyze literary works
+  → Understand cultural themes
+  → Appreciate language use
+
+================================================================================
+MARKS DISTRIBUTION AT A GLANCE
+================================================================================
+
+                    50 marks        30 marks       20 marks
+                    ▓▓▓▓▓▓▓▓▓▓       ▓▓▓▓▓▓       ▓▓▓▓
+                    ESE             Internal      Practical
+                    (Theory)        (Theory)      (ESE)
+
+30 marks            20 marks        30 marks
+▓▓▓▓▓▓              ▓▓▓▓            ▓▓▓▓▓▓
+PBL                 Practical       50 (Total
+Topics              Assessment      Practical)
+
+================================================================================
+END OF GRAPHICAL SUMMARY
+================================================================================
+
+For detailed information, see: LECTURE_PLANNING_CO_PO_MAPPING_FINAL.txt
+
